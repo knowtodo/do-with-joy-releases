@@ -1,7 +1,7 @@
 {
   "app_id": "timesaver",
-  "version": "1.1.11",
-  "download_url": "https://github.com/knowtodo/do-with-joy-releases/releases/download/timesaver-v1.1.11/TIMESAVER-1.1.11.zip",
-  "sha256": "e7ce4c86ac4e3b176ba982f3b82f07954192596a320bcd916377f21f25613dd7",
-  "release_notes": "[변경사항]\n- 구직촉진수당 활동번호에 11번 취업을 추가하고 기타 활동을 12번으로 변경 (IAP 활동번호는 유지)\n- 취업사실 확인, 기업명·취업일 필수 입력 검증 및 전용 상담일지 생성 개선\n- 입사지원 기업명·지원일자를 기업별로 개별 출력하고 일부이행 시 실제 수행한 활동만 표시\n- 날짜 입력 형식 안내를 상담일지 제목 옆으로 통합하고 개별 입력 예시를 제거\n- YY.MM.DD / YYMMDD / YYYY-MM-DD 입력 형식과 기존 날짜 파싱·계산 유지"
+  "version": "1.1.12",
+  "download_url": "https://github.com/knowtodo/do-with-joy-releases/releases/download/timesaver-v1.1.12/TIMESAVER-1.1.12.zip",
+  "sha256": "f428597abcb91ba89690d525c5be186d31e4f217e62b5b3c0e5d8a8c6eb0b664",
+  "release_notes": "[변경사항]\n- 구직촉진수당 상담일지에 해당 회차 신청서 제출/미제출 선택 기능 추가\n- 채용정보 제공 상담일지 탭 신설\n- 직업훈련 기간연장 및 집중취업알선기간 자동 계산 기능 개선\n- 구직촉진수당 신청 및 증빙자료 안내 메시지 개편\n- IAP 변경 시 회차별 구직활동 상세 입력 기능 개선\n- YYYY/MM/DD 날짜 입력 형식 추가\n- 구직활동 인정건수는 입력 화면에만 표시하고 상담일지 자동 출력에서 제외\n- 좌측 메뉴 스크롤 및 설정·복구·종료 버튼 표시 개선\n- 모든 상담일지에서 하이픈 앞 들여쓰기 공백 정리\n- 기존 사용자 설정 및 라이선스 호환성 유지"
 }
