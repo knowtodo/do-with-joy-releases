@@ -1,0 +1,14 @@
+{
+  "application": "timesaver",
+  "version": "1.1.12",
+  "source_repository": "knowtodo/timesaver",
+  "source_run_id": "50652341003",
+  "artifact_name": "TIMESAVER-1.1.12-RELEASE-CANDIDATE",
+  "expected_source_commit": "afa267f79f6fa60373be9c428dd032d5fdf08c81",
+  "expected_zip_sha256": "f428597abcb91ba89690d525c5be186d31e4f217e62b5b3c0e5d8a8c6eb0b664",
+  "expected_exe_sha256": "e287680f4125ea8cce012a65af655fc85833b71e8a7d30309734967f4ca0e546",
+  "expected_updater_sha256": "141f78ad89c63654479fd9b990fe423f1902eff904947b4ef5583bb1030ceaac",
+  "expected_repair_sha256": "2768172519aad30080241f1e763b6c1d79abfb0974ae9ef9f50607899e9e5b90",
+  "expected_repair_bytes": "12586430",
+  "release_notes": "[변경사항]\n- 구직촉진수당 상담일지에 해당 회차 신청서 제출/미제출 선택 기능 추가\n- 채용정보 제공 상담일지 탭 신설\n- 직업훈련 기간연장 및 집중취업알선기간 자동 계산 기능 개선\n- 구직촉진수당 신청 및 증빙자료 안내 메시지 개편\n- IAP 변경 시 회차별 구직활동 상세 입력 기능 개선\n- YYYY/MM/DD 날짜 입력 형식 추가\n- 구직활동 인정건수는 입력 화면에만 표시하고 상담일지 자동 출력에서 제외\n- 좌측 메뉴 스크롤 및 설정·복구·종료 버튼 표시 개선\n- 모든 상담일지에서 하이픈 앞 들여쓰기 공백 정리\n- 기존 사용자 설정 및 라이선스 호환성 유지"
+}
