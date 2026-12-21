@@ -1,7 +1,7 @@
 {
   "app_id": "timesaver",
-  "version": "1.1.12",
-  "download_url": "https://github.com/knowtodo/do-with-joy-releases/releases/download/timesaver-v1.1.12/TIMESAVER-1.1.12.zip",
-  "sha256": "f428597abcb91ba89690d525c5be186d31e4f217e62b5b3c0e5d8a8c6eb0b664",
-  "release_notes": "[변경사항]\n- 구직촉진수당 상담일지에 해당 회차 신청서 제출/미제출 선택 기능 추가\n- 채용정보 제공 상담일지 탭 신설\n- 직업훈련 기간연장 및 집중취업알선기간 자동 계산 기능 개선\n- 구직촉진수당 신청 및 증빙자료 안내 메시지 개편\n- IAP 변경 시 회차별 구직활동 상세 입력 기능 개선\n- YYYY/MM/DD 날짜 입력 형식 추가\n- 구직활동 인정건수는 입력 화면에만 표시하고 상담일지 자동 출력에서 제외\n- 좌측 메뉴 스크롤 및 설정·복구·종료 버튼 표시 개선\n- 모든 상담일지에서 하이픈 앞 들여쓰기 공백 정리\n- 기존 사용자 설정 및 라이선스 호환성 유지"
+  "version": "1.1.13",
+  "download_url": "https://github.com/knowtodo/do-with-joy-releases/releases/download/timesaver-v1.1.13/TIMESAVER-1.1.13.zip",
+  "sha256": "c17a04c104f48f60965476b8788908e9b40864c9ca294a00ac6c063ce60ebea1",
+  "release_notes": "[변경사항]\n- 직업훈련 기간연장 계산기 출력 간소화 및 신청 가능한 마지막 훈련종료일 표시\n- 직업훈련 기간 판정 문구를 신청 가능/신청 불가능으로 단순화\n- 기간연장 상담일지의 연장기간 시작일을 초기상담일 기준으로 수정\n- 구직준비도 점검 & IAP 재진단 메뉴 한 줄 표시 및 검색·라우팅 유지\n- 증빙자료 정리도구 Ctrl+V를 활성 화면에 한정해 일반 텍스트 붙여넣기 충돌 해결\n- 기존 사용자 설정 및 라이선스 호환성 유지"
 }
