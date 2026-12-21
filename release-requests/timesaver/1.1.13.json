@@ -1,0 +1,14 @@
+{
+  "application": "timesaver",
+  "version": "1.1.13",
+  "source_repository": "knowtodo/timesaver",
+  "source_run_id": "50826519354",
+  "artifact_name": "TIMESAVER-1.1.13-RELEASE-CANDIDATE",
+  "expected_source_commit": "cc768e2ac3852c6f58a039e3af52be8c3b8ad6b6",
+  "expected_zip_sha256": "c17a04c104f48f60965476b8788908e9b40864c9ca294a00ac6c063ce60ebea1",
+  "expected_exe_sha256": "4aeea0310e6fe872916c768550217076bdbbf378e420bcb5be514e6e23597372",
+  "expected_updater_sha256": "141f78ad89c63654479fd9b990fe423f1902eff904947b4ef5583bb1030ceaac",
+  "expected_repair_sha256": "12539fefd4e937fec656bf348cd13c9761e04bd1743d138624bdfcb6e5a9f412",
+  "expected_repair_bytes": "12587046",
+  "release_notes": "[변경사항]\n- 직업훈련 기간연장 계산기 출력 간소화 및 신청 가능한 마지막 훈련종료일 표시\n- 직업훈련 기간 판정 문구를 신청 가능/신청 불가능으로 단순화\n- 기간연장 상담일지의 연장기간 시작일을 초기상담일 기준으로 수정\n- 구직준비도 점검 & IAP 재진단 메뉴 한 줄 표시 및 검색·라우팅 유지\n- 증빙자료 정리도구 Ctrl+V를 활성 화면에 한정해 일반 텍스트 붙여넣기 충돌 해결\n- 기존 사용자 설정 및 라이선스 호환성 유지"
+}
